@@ -55,8 +55,15 @@
           <h2>Three collections</h2>
           <p>Simple ranges, clearly named, ready to order.</p>
         </header>
+        <div class="filters" role="group" aria-label="Filter collections">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="dresses" aria-pressed="false">Unstitched dresses</button>
+          <button type="button" class="filter" data-filter="bedsheets" aria-pressed="false">Bedsheets</button>
+          <button type="button" class="filter" data-filter="covers" aria-pressed="false">Sofa covers</button>
+        </div>
+        <p class="filter-status" id="filter-status" aria-live="polite">Showing all three collections.</p>
         <div class="card-grid">
-          <article class="card">
+          <article class="card" data-category="dresses">
             <div class="swatch swatch-dress" aria-hidden="true"></div>
             <h3>Women's unstitched dresses</h3>
             <p>
@@ -69,7 +76,7 @@
               <li>Plain and printed options</li>
             </ul>
           </article>
-          <article class="card">
+          <article class="card" data-category="bedsheets">
             <div class="swatch swatch-bed" aria-hidden="true"></div>
             <h3>Bedsheets</h3>
             <p>
@@ -82,7 +89,7 @@
               <li>Solid shades and light patterns</li>
             </ul>
           </article>
-          <article class="card">
+          <article class="card" data-category="covers">
             <div class="swatch swatch-sofa" aria-hidden="true"></div>
             <h3>Sofa covers</h3>
             <p>
@@ -133,6 +140,11 @@
             </div>
           </li>
         </ol>
+        <label class="cod-toggle">
+          <input type="checkbox" id="cod-confirm">
+          <span>I understand this order is Cash on Delivery only.</span>
+        </label>
+        <p class="cod-note" id="cod-note" hidden>Confirmed. Pay the cash amount when the parcel arrives.</p>
       </div>
     </section>
   </main>
@@ -151,5 +163,6 @@
     </div>
     <p class="copyright">&copy; NH Fashion Collection and Home</p>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
